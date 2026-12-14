@@ -21,5 +21,10 @@ Candidate number: 74
 The code and documentation in this project are released under the MIT License.
 The dataset was downloaded from Kaggle. The Kaggle dataset page recommends the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The dataset includes sources such as Our World in Data, the World Bank, and IGME Child Mortality Estimates.
 The dataset is not my own creation, and attribution to the original sources is preserved.
-
 The analysis and documentation were created for PSY-3035.
+## Report
+The full documented analysis is available in:
+- `life_expectancy_analysis.html`
+- `life_expectancy_analysis.ipynb`
+## Repository
+[View the GitHub repository](https://github.com/Sun-jern/Life_expectancy_analysis)
